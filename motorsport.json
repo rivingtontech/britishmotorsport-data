@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T23:42:37+00:00",
+ "generatedAt": "2026-12-13T07:35:27+00:00",
  "attribution": "Teams, drivers, riders and standings from Wikipedia (CC BY-SA 4.0). BSB timetable from britishsuperbike.com. Circuit photos and maps from Wikimedia Commons, credited individually. Champions, past winners and lap records from Wikipedia (CC BY-SA 4.0).",
  "series": [
   {
@@ -584,7 +584,7 @@
      "rounds": "1–4",
      "nationality": "United Kingdom",
      "countryCode": "GB",
-     "summary": "Max Buxton Holden (born 14 August 2005) is a British racing driver who last competed for Speedworks Corolla Racing in the British Touring Car Championship. He is the son of former BTCC driver Danny Buxton.",
+     "summary": "Maximus William Buxton Holden, more commonly known as Max Buxton, (born 14 August 2005) is a British racing driver who last competed for Speedworks Corolla Racing in the British Touring Car Championship. He is the son of former BTCC driver Danny Buxton.",
      "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Buxton-2026-Silverstone.jpg/500px-Buxton-2026-Silverstone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
      "wikipediaURL": "https://en.wikipedia.org/wiki/Max_Buxton"
     },
@@ -24157,7 +24157,7 @@
     "wins": 23,
     "firstWin": 2019,
     "lastWin": 2025,
-    "summary": "Jake James Hill (born 22 February 1994) is a British racing driver who competes in the 24H Series driving a Ferrari 296 GT3 Evo for Era Motorsport. He previously competed in the British Touring Car Championship, which he won in 2024, driving a BMW 330e M Sport for West Surrey Racing under the Laser Tools Racing with MB Motorsport banner.",
+    "summary": "Jake James Hill (born 22 February 1994) is a British racing driver who competes in the 24H Series, driving a Ferrari 296 GT3 Evo for Era Motorsport. He previously competed in the British Touring Car Championship, which he won in 2024, driving a BMW 330e M Sport for West Surrey Racing under the Laser Tools Racing with MB Motorsport banner.",
     "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/DSC_6637_%2852915653093%29.jpg/500px-DSC_6637_%2852915653093%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "wikipediaURL": "https://en.wikipedia.org/wiki/Jake_Hill_(racing_driver)"
    },
