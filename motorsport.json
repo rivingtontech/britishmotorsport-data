@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T06:27:52+00:00",
+ "generatedAt": "2026-12-20T14:43:19+00:00",
  "attribution": "Teams, drivers, riders and standings from Wikipedia (CC BY-SA 4.0). BSB timetable from britishsuperbike.com. Circuit photos and maps from Wikimedia Commons, credited individually. Champions, past winners and lap records from Wikipedia (CC BY-SA 4.0). Series introductions from Wikipedia (CC BY-SA 4.0).",
  "series": [
   {
@@ -89,14 +89,8 @@
    },
    "watch": [
     {
-     "name": "ITV4",
-     "detail": "Every race live, free-to-air",
-     "kind": "tv",
-     "url": "https://www.itv.com/watch/channel/itv4"
-    },
-    {
      "name": "ITVX",
-     "detail": "Live stream and catch-up",
+     "detail": "Every race live and free on ITV4, with catch-up",
      "kind": "stream",
      "url": "https://www.itv.com/watch/categories/sport"
     },
